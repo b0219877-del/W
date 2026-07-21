@@ -1,11 +1,29 @@
+showLogin();
+
+function showLogin() {
+
 document.getElementById("app").innerHTML = `
 <h1>W</h1>
 
-<button onclick="hello()">
-اضغط هنا
+<p>Welcome to W</p>
+
+<button onclick="showHome()">
+دخول
 </button>
 `;
 
-function hello(){
-    alert("WELCOME TO W");
+}
+
+function showHome() {
+
+document.getElementById("app").innerHTML = `
+<h1>الصفحة الرئيسية</h1>
+
+<p>أول تطبيق لك يعمل بنجاح!</p>
+
+<button onclick="showLogin()">
+رجوع
+</button>
+`;
+
 }
