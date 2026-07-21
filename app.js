@@ -1,63 +1,51 @@
-const app = document.getElementById("app");
+showLogin();
 
-app.innerHTML = `
-<div style="
-background:black;
-min-height:100vh;
-color:white;
-padding:20px;
-font-family:Arial;
-">
+function showLogin() {
 
-<h1 style="
-font-size:60px;
-color:#E50914;
-margin:0;
-">
-W
-</h1>
+document.getElementById("app").innerHTML = `
+<h1>W</h1>
 
-<h2>Welcome to W</h2>
+<p>Welcome to W</p>
 
-<p style="color:gray;">
-Unlimited Movies & Series
-</p>
-
-<button onclick="showMovie()" style="
-padding:15px;
-border:none;
-border-radius:10px;
-background:#E50914;
-color:white;
-font-size:18px;
-margin-top:20px;
-">
-اضغط هنا
+<button onclick="showHome()">
+دخول
 </button>
-
-<div id="movie"></div>
-
-</div>
 `;
 
-function showMovie() {
-    document.getElementById("movie").innerHTML = `
-    <div style="
-    margin-top:20px;
-    background:#111;
-    padding:15px;
-    border-radius:15px;
-    ">
-        <img
-        src="https://picsum.photos/350/180"
-        style="
-        width:100%;
-        border-radius:10px;
-        ">
+}
 
-        <h3>The First Movie</h3>
+function showHome() {
 
-        <p>Coming Soon...</p>
-    </div>
-    `;
+document.getElementById("app").innerHTML = `
+<h1>الصفحة الرئيسية</h1>
+
+<button onclick="showMovies()">
+الأفلام
+</button>
+
+<br><br>
+
+<button onclick="showLogin()">
+رجوع
+</button>
+`;
+
+}
+
+function showMovies() {
+
+document.getElementById("app").innerHTML = `
+<h1>صفحة الأفلام</h1>
+
+<p>1- The First Movie</p>
+
+<p>2- Coming Soon</p>
+
+<br>
+
+<button onclick="showHome()">
+العودة للرئيسية
+</button>
+`;
+
 }
